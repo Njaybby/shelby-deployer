@@ -1,5 +1,3 @@
-
-```markdown
 # Shelby Deployer
 
 A custom Node.js deployment pipeline and local gateway for the Shelby decentralized testnet.
@@ -64,5 +62,3 @@ npx tsx src/serve.ts my-dapp
 ```
 
 Then visit **http://localhost:3000** to view your decentralized deployment.
-```
-
